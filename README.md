@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px)" srcset="profile/hero-mobile.svg?v=20261116112921" />
-  <img src="profile/hero.svg?v=20261116112921" width="100%" alt="Richard Ivan — Full-Stack Developer with 5+ years of experience across Taiwan and Indonesia" />
+  <source media="(max-width: 600px)" srcset="profile/hero-mobile.svg?v=20261207133619" />
+  <img src="profile/hero.svg?v=20261207133619" width="100%" alt="Richard Ivan — Full-Stack Developer with 5+ years of experience across Taiwan and Indonesia" />
 </picture>
 
 <br/>
